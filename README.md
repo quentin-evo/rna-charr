@@ -1,6 +1,9 @@
 # rna-charr
 
-These are scripts and information on data preprocessing associated with the Paper "Evolution of canalization: lessons from a classic case of resource polymorphism"    
+These are scripts and information on data preprocessing related to the paper: 
+
+Horta-Lacueva, Q.J.-B., Jónsson, Z.O., Thorholludottir, D.A. V, Hallgrímsson, B. & Kapralova, K.H. (2023) Rapid and biased evolution of canalization during adaptive divergence revealed by dominance in gene expression variability during Arctic charr early development. Communications Biology, 6, 897. https://doi.org/10.1038/s42003-023-05264-5 
+
 
 ## Scripts
 
